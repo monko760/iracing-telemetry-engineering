@@ -1,0 +1,26 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+artifacts/
+publish/
+
+## Node
+web/node_modules/
+web/dist/
+
+## Local data
+*.db
+*.db-shm
+*.db-wal
+.local-data/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## IDE
+.idea/
+*.swp
